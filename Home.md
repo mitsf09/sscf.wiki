@@ -3,7 +3,7 @@
 [This is the SSCF home page](https://github.com/mitsf09/sscf/wiki/Sustainable-Supply-Chain-Framework-%E2%80%90-Home)
 
 
-[SSCF PDF](https://github.com/mitsf09/sscf/blob/main/SSCRA_SACS_Overview_v1.0.pdf)
+![SSCF PDF](https://github.com/mitsf09/sscf/blob/main/SSCRA_SACS_Overview_v1.0.pdf)
 
 
 x
