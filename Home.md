@@ -3,7 +3,7 @@
 [This is the SSCF home page](https://github.com/mitsf09/sscf/wiki/Sustainable-Supply-Chain-Framework-%E2%80%90-Home)
 
 
-![SSCF Picture](https://github.com/mitsf09/sscf/blob/main/SSCF_Pic.png)
+
 
 
 x
@@ -15,6 +15,15 @@ x
 
 Introducing Perplexity Deep Research
 Today we’re launching Deep Research to save you hours of time by conducting in-depth research and analysis on your behalf. When you ask a Deep Research question, Perplexity performs dozens of searches, reads hundreds of sources, and reasons through the material to autonomously deliver a comprehensive report. It excels at a range of expert-level tasks—from finance and marketing to product research—and attains high benchmarks on Humanity’s Last Exam.
+
+
+
+
+
+![SSCF Picture](https://github.com/mitsf09/sscf/blob/main/SSCF_Pic.png)
+
+
+
 
 We believe everyone should have access to powerful research tools. That’s why we’re making Deep Research free for all. Pro subscribers get unlimited Deep Research queries, while non-subscribers will have access to a limited number of answers per day. Deep Research is available on Web starting today and will soon be rolling out to iOS, Android, and Mac. (Be sure update your apps to the latest version.)
 
