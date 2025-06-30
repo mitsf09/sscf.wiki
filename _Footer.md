@@ -1,1 +1,1 @@
-footer
+[SSCF - Home](https://github.com/mitsf09/sscf/wiki)
