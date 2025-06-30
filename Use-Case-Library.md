@@ -15,4 +15,4 @@ There are two type of Use Cases; industry-specific and cross-industry, hence the
 * Supply Chains Due Dilligence Check
 
 ### Energy Utilities
-TDB* 
+* TDB
