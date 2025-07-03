@@ -8,3 +8,4 @@
 * Digital Sustainability Playbook
 * Project Setup
 * License Agreement
+* Glossary
