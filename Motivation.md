@@ -4,5 +4,7 @@ Sustainability is defined as the combination of people, plant and profit accordi
 
 For various reasons the transformation of global supply chain towards real sustainability has been slow and was mainly driven by major incidents like oil spills or detected human rights violation.
 
-To show the value of a sustainable supply chain, give guidance on a transformation and provide accelerators for building sustainability solutions, Platform Industrie 4.0 (Digital Business Model working group) and the MIT Club of Germany (Sustainability working group) initiated the Sustainable Supply Chain Framework to accelerate the adoption of sustainable solution in global supply chains. Every day earlier a sustainability solution is in production can have a positive impact on people, planet and profit.
+To show the value of a sustainable supply chain, give guidance on its transformation and provide accelerators for building sustainability solutions, Platform Industrie 4.0 (Digital Business Model working group) and the MIT Club of Germany (Sustainability working group) initiated the Sustainable Supply Chain Framework to accelerate the adoption of sustainable solution in global supply chains. Every day earlier a sustainability solution is in production can have a positive impact on people, planet and profit.
+
+You can find a 15 minute video of the very first presentation of the Sustainable Supply Chain Framework on the Hannover Messe on the YouTube channel of the MIT Club of Germany as a [recording](https://youtu.be/AoYs_KNUsOw?si=0EFaPSQWOYjRCSKL).
 
