@@ -6,6 +6,6 @@
 * Solution Building Block Library
 * [Solution Architecture Co‐Pilot](https://github.com/mitsf09/sscf/wiki/Solution-Architecture-Co%E2%80%90Pilot)
 * Digital Sustainability Playbook
-* [Project Setup] (https://github.com/mitsf09/sscf/wiki/Project-Setup)
+* [Project Setup](https://github.com/mitsf09/sscf/wiki/Project-Setup)
 * [Licensing Model](https://github.com/mitsf09/sscf/wiki/Licensing-Model)
 * Glossary
