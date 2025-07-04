@@ -2,29 +2,29 @@ The [MIT Alumni Energy, Environment and Sustainability Network](https://eesn.alu
 
 The components can also be licensed individually and the list below shows the available licensing models for each framework component.
 
-Use Case Library
+### ## Use Case Library
 
 [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-Sustainablility Reference Architecture
+### Sustainablility Reference Architecture
 
 [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-Solution Architecture Co-Pilot
+### Solution Architecture Co-Pilot
 
 [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-Solution Building Block Repository
+### Solution Building Block Repository
 
 [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
-Digital Sustainability Playbook
+### Digital Sustainability Playbook
 
 [C](https://creativecommons.org/licenses/by-nc-sa/4.0/)[Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
