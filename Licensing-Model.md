@@ -26,7 +26,7 @@ The components can also be licensed individually and the list below shows the av
 
 ### Digital Sustainability Playbook
 
-[C](https://creativecommons.org/licenses/by-nc-sa/4.0/)[Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+[Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
 [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
