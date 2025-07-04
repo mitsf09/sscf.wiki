@@ -8,3 +8,7 @@ To show the value of a sustainable supply chain, give guidance on its transforma
 
 You can find a 15 minute video of the very first presentation of the Sustainable Supply Chain Framework on the Hannover Messe on the YouTube channel of the MIT Club of Germany as a [recording](https://youtu.be/AoYs_KNUsOw?si=0EFaPSQWOYjRCSKL).
 
+Of course the framework has changes since its inception and as a open-source project this will continue.
+
+We are grateful to our direct and indirect supporters of the framework. There is still much scope to cover in the future, so we invite every one who wants to make the world a better place and has knowledge in digital an/or sustainability to join us. Please reach out to peter.klement@alum.mit.edu to see if this project suits you and your are a good fit for this initiative.
+
