@@ -2,7 +2,7 @@ The [MIT Alumni Energy, Environment and Sustainability Network](https://eesn.alu
 
 The components can also be licensed individually and the list below shows the available licensing models for each framework component.
 
-### ## Use Case Library
+### Use Case Library
 
 [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
