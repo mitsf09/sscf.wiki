@@ -13,6 +13,7 @@ The components can also be licensed individually and the list below shows the av
 ### Solution Architecture Co-Pilot
 
 [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
 [Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 
 ### Solution Building Block Repository
