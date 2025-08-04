@@ -6,4 +6,13 @@ Both parties transferred the ownership of the IP to INOVIA Solutions and the pro
 
 From a digital perspective the SSCF is based on the work done in the following organizations:
 
-Catena-X (CX) Manufacturing-X (MX) Platform Industrie 4.0 (PI4.0) Industrial Digital Twin Association (IDTA) Digital Twin Consortium (DTC) Institute of Asset Management (IAM)
+- Catena-X (CX)
+- Manufacturing-X (MX)
+- Platform Industrie 4.0 (PI40)
+- Industrial Digital Twin Association (IDTA)
+- Digital Twin Consortium (DTC)
+- Institute of Asset Management (IAM)
+- Gaia-X (GX)
+- International Data Space Association (IDSA)
+
+The abbreviations in "()" are used throughout this Wiki and are not official abbreviations used by those organizations.
