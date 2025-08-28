@@ -10,7 +10,13 @@ The components can also be licensed individually and the list below shows the av
 
 [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
-### Solution Architecture Co-Pilot
+### Business Analysis Copilot
+
+[Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
+
+[Creative Commons BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
+
+### Solution Architecture Copilot
 
 [Creative Commons BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 
