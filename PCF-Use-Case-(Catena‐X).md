@@ -3,65 +3,65 @@ The main differences are:
 1. Using of standard modeling notations for diagrams
 1. Using a improved Catena-X KIT structure that is currently piloted in the Catena-X use case Due Diligence Check (SME).
 
-* Introduction
+# Introduction
 
-* Business Motivation
+# Business Motivation
 
-** Vision & Mission
+## Vision & Mission
 
-** Business Value
+## Business Value
 
-** SMART Objecties & KPIs
+## SMART Objecties & KPIs
 
-** Business Impact & Risk Analyis
+## Business Impact & Risk Analyis
 
-* Business Architecture
+# Business Architecture
 
-** Personas
+## Personas
 
-** Supply Chain Process
+## Supply Chain Process
 
-** Business Capabilities
+## Business Capabilities
 
-** Business Processes
+## Business Processes
 
-** Business Rules
+## Business Rules
 
-** Access and Usage Policy
+## Access and Usage Policy
 
-* Data Architecture
+# Data Architecture
 
-** Semantic Data Model (Ontology)
+## Semantic Data Model (Ontology)
 
-** Syntactical Data Model (Schema)
+## Syntactical Data Model (Schema)
 
-** Data Flows
+## Data Flows
 
-* Application Architecture
+# Application Architecture
 
-** Integration Model
+## Integration Model
 
-** API
+## API
 
-** UI
+## UI
 
-* Additional Architecture Information
+# Additional Architecture Information
 
-** Non-Functional Requirements
+## Non-Functional Requirements
 
-** Constraints and Assumptions
+## Constraints and Assumptions
 
-* Supporting Information
+# Supporting Information
 
-** Reference Implementations
+## Reference Implementations
 
-** Relevant Standards
+## Relevant Standards
 
-** Learning Resources
+## Learning Resources
 
-** References
+## References
 
-** Glossary
+## Glossary
 
-** Licensing 
+## Licensing 
 
