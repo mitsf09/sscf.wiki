@@ -3,3 +3,5 @@
 
 * Standardizes calculation of the PCF
 > Through defined business rules for the calculation of the PCF, the organization can be sure that the PCF data they receive and send follows an industry wide standard in calculating the PCF value.
+***
+[Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
