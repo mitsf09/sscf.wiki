@@ -16,7 +16,7 @@ This section describes why an organization would invest in creating a solution f
 
 ## [Vision & Mission](https://github.com/mitsf09/sscf/wiki/Vision-&-Mission)
 
-## Business Value
+## [Business Value](https://github.com/mitsf09/sscf/wiki/Business-Value)
 
 ## SMART Objecties & KPIs
 
