@@ -1,6 +1,6 @@
 Even as a open-source project we need structure, but for the time being we keep it super simple.
 
-The project currently run under the MIT Alumni Energy, Environment and Sustainability Network, supported by INOVIA Solutions and its partners.
+The project is part of the Sustainable Supply Chain Initiative of the the MIT Alumni Energy, Environment and Sustainability Network, supported by INOVIA Solutions and other industry, research and academic partners.
 
 There is a core team, plus associated team members that join for a limited amount of time to work on a specific scope item. This can be for example a student team, doing an industry project.
 
