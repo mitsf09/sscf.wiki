@@ -3,7 +3,7 @@ The main differences are:
 1. Using of standard modeling notations for diagrams
 1. Using a improved Catena-X KIT structure that is currently piloted in the Catena-X use case Due Diligence Check (SME).
 
-# Introduction
+# [Introduction](https://github.com/mitsf09/sscf/wiki/Introduction)
 
 # Business Motivation
 
