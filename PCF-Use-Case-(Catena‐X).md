@@ -12,7 +12,7 @@ Provide a comprehensive overview about the methods and tools for a PCF data exch
 
 # Business Motivation
 
-## Vision & Mission
+## [Vision & Mission](https://github.com/mitsf09/sscf/wiki/Vision-&-Mission)
 
 ## Business Value
 
