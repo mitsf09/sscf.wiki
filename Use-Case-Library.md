@@ -11,8 +11,8 @@ There are two type of Use Cases; industry-specific and cross-industry, hence the
 ### Automotive
 
 * Catena-X Integration
-* Product Carbon Footprint (PCF)
-* Supply Chains Due Dilligence Check
+* [Catena-X PCF](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
+* Catena-X Due Diligence Check
 
 ### Energy Utilities
 * TDB
