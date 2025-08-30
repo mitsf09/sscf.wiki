@@ -12,6 +12,8 @@ Provide a comprehensive overview about the methods and tools for a PCF data exch
 
 # Business Motivation
 
+This section describes why an organization would invest in creating a solution for exchanging PCF data in their supply chain.
+
 ## [Vision & Mission](https://github.com/mitsf09/sscf/wiki/Vision-&-Mission)
 
 ## Business Value
