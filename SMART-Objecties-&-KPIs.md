@@ -12,7 +12,7 @@ If you connect business value with objectives and objectives with KPI, everyone 
 | Objective | KPI |
 | --------- | -------- |
 | Percentage of PCF calculations that use the Catena-X PCF Rule Book | Chief Sustainability Officer and Supply Chain Director: Percentage of PCF calculations that use the Catena-X PCF Rule Book |     
-                    k
+                    
 
 ***
 [Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
