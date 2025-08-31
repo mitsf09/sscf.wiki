@@ -8,9 +8,11 @@ The impact analysis is done based on a business capability model. Each impact po
 # Business Impact Analysis
 ## Develop Vision and Strategy
 **Opportunity:** This is an additional puzzle piece to my sustainability strategy, making its implementation easier.
+
 **Risk:** If I invest in a new digital solution and not all my suppliers do the same, the potential benefits will be limited.
 ## Develop and Manage Products and Services ##
 **Opportunity:** The Catena-X standard allows to streamline the data exchange in a global supply chain. As a customer I can the PCF information of all suppliers in standards format with a standard calculation method for the PCF value, allowing me to easier aggregate data for my sustainability reporting (scope 3) and add it go my own emissions to calculate my own product carbon footprint.
+
 **Risk:** If I invest in a new digital solution and not all my suppliers do the same, the potential benefits will be limited.
 ## Market and Sell Products and Services
 **Opportunity:** I can confidently provide the carbon footprint of my products to my customer, based on standards.
