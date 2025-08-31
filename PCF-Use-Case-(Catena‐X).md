@@ -20,7 +20,7 @@ This section describes why an organization would invest in creating a solution f
 
 ## [SMART Objecties & KPIs](https://github.com/mitsf09/sscf/wiki/SMART-Objecties-&-KPIs)
 
-## Business Impact & Risk Analyis
+## [Business Impact Analysis](https://github.com/mitsf09/sscf/wiki/Business-Impact-Analysis)
 
 # Business Architecture
 
