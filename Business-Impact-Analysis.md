@@ -19,4 +19,7 @@ The impact analysis is done based on a business capability model. Each impact po
 ## Manage Enterprise Risk, Compliance, Remediation and Resiliency
 **Opportunity:** I can streamline my sustainability reporting, being for confident about the data quality.
 
+***
+[Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
+
 
