@@ -6,7 +6,7 @@ If you connect business value with objectives and objectives with KPI, everyone 
 **Standardized exchange of PCF Data**
 | Objective | KPI |
 | --------- | -------- |
-| Percentage of supplier integrations points, that use Catena-X PCF data exchange | Supply Chain Director, Chief Procurement Officer and Chief Information Officer:<br />  |
+| Percentage of supplier integrations points, that use Catena-X PCF data exchange | Supply Chain Director, Chief Procurement Officer and Chief Information Officer: |
 |                | Percentage of supplier integrations points, that use Catena-X PCF data exchange  |
 
 
