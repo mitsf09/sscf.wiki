@@ -76,3 +76,6 @@ For other sub-components, which only make up a small proportion of the upstream 
 If necessary, put other emissions and further data into the calculation (e.g., transport emissions, waste, recycling quotas, ...).
 Put it all together and get the overall PCF.
 Transfer PCF to the exchange tool (or in general: make the PCF data available).
+
+***
+[Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
