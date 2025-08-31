@@ -18,7 +18,7 @@ This section describes why an organization would invest in creating a solution f
 
 ## [Business Value](https://github.com/mitsf09/sscf/wiki/Business-Value)
 
-## [SMART Objecties & KPIs](https://github.com/mitsf09/sscf/wiki/SMART-Objecties-&-KPIs)
+## [SMART Objectives & KPIs](https://github.com/mitsf09/sscf/wiki/SMART-Objecties-&-KPIs)
 
 ## [Business Impact Analysis](https://github.com/mitsf09/sscf/wiki/Business-Impact-Analysis)
 
