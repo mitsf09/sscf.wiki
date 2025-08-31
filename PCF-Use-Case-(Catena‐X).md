@@ -28,7 +28,7 @@ This section the updated design of the business that is required to implement th
 
 ## [Personas](https://github.com/mitsf09/sscf/wiki/Personas)
 
-## Supply Chain Process
+## [Supply Chain Process](https://github.com/mitsf09/sscf/wiki/Supply-Chain-Process)
 
 ## Business Capabilities
 
