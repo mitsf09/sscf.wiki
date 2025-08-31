@@ -26,7 +26,7 @@ This section describes why an organization would invest in creating a solution f
 
 This section the updated design of the business that is required to implement the PCF use case.
 
-## Personas
+## [Personas](https://github.com/mitsf09/sscf/wiki/Personas)
 
 ## Supply Chain Process
 
