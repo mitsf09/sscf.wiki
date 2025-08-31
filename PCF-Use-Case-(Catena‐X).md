@@ -24,6 +24,8 @@ This section describes why an organization would invest in creating a solution f
 
 # Business Architecture
 
+This section the updated design of the business that is required to implement the PCF use case.
+
 ## Personas
 
 ## Supply Chain Process
