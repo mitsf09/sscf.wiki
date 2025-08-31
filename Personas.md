@@ -13,3 +13,6 @@ Auditor (external) | He does a yearly audit of conformity with Catena-X methodol
 Sustainability Associations / Institutions | They provide industry-specific averages and benchmarks of PCF values. |   |  
 
 <br class="Apple-interchange-newline">
+
+***
+[Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
