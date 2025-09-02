@@ -28,11 +28,11 @@ The affected part of the supply chain is only of minor relevance to the PCF; the
 The supplier cannot or does not want to provide corresponding data.
 However, it is important that a PCF value reported from a supplier to its customer always represents the entire supply chain behind it. Therefore, the following data is recorded in a PCF calculation and aggregated to form the resulting PCF:
 
-direct emissions that are generated in the supplier's own production system ("Scope 1")
-indirect emissions from purchased energy ("Scope 2")
-upstream emissions caused by purchased products from the upstream supply chain ("Scope 3")
+* direct emissions that are generated in the supplier's own production system ("Scope 1")
+* indirect emissions from purchased energy ("Scope 2")
+* upstream emissions caused by purchased products from the upstream supply chain ("Scope 3")
 
-<Diagram PCF in automotive supply chain>
+![PCF in Automotive Supply Chain](https://github.com/user-attachments/assets/7d8bc32f-b86f-4a1f-aaa5-2df746fbf743)
 
 The data for direct and indirect emissions will usually come from internal data sources, as these emission-shares are generated in the supplier's own production system. The upstream emissions ("Scope 3") can either be requested from the respective sub-supplier or could be calculated, e.g. by using information from eco-databases. Putting all together, the transparency on the PCF for a given part or component is created through a cascade of top-to-bottom PCF requests, and a cascade of aggregated PCF data from bottom to top.
 
