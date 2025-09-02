@@ -34,14 +34,12 @@ However, it is important that a PCF value reported from a supplier to its custom
 
 ![PCF in Automotive Supply Chain](https://github.com/user-attachments/assets/7d8bc32f-b86f-4a1f-aaa5-2df746fbf743)
 
-![PCF in Automotive Supply Chain](https://github.com/user-attachments/assets/6aa741dd-7d53-4f6c-b97d-55d15419558e)
-
 The data for direct and indirect emissions will usually come from internal data sources, as these emission-shares are generated in the supplier's own production system. The upstream emissions ("Scope 3") can either be requested from the respective sub-supplier or could be calculated, e.g. by using information from eco-databases. Putting all together, the transparency on the PCF for a given part or component is created through a cascade of top-to-bottom PCF requests, and a cascade of aggregated PCF data from bottom to top.
 
 # Customer Journey "PCF Data Exchange"
 This customer journey describes the exchange of PCF data in an asynchronous request/response process.
 
-<Diagram>
+![CustomerJourneyPCFDataExchange](https://github.com/user-attachments/assets/1d94ef7f-5391-4b84-8358-f76555a06293)
 
 PCF data is exchanged between a data consumer (e.g., supplier on tier n) and a data provider (e.g., supplier on tier n+1). It is basically an asynchronous request/response process that is started by the data consumer:
 
