@@ -17,7 +17,7 @@ The following illustration describes the logical structure of the Catena-X PCF d
 
 The table below shows the details of each data field in the Catena-X PCF data model:
 
-[Adoption View _ Eclipse Tractus-X.pdf](https://github.com/user-attachments/files/22104542/Adoption.View._.Eclipse.Tractus-X.pdf)
+
 
 
 ***
