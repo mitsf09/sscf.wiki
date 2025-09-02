@@ -13,5 +13,7 @@ The Catena-X PCF data model has been developed in accordance with the "Technical
 
 The following illustration describes the logical structure of the Catena-X PCF data model:
 
+![PCF_Semantic_DataModel](https://github.com/user-attachments/assets/588b8d3f-a1fb-4c1f-be9d-a0b69d48d841)
+
 ***
 [Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
