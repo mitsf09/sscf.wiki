@@ -20,7 +20,7 @@ The exchange-process is initiated top-down (e.g., at the OEM; but it can also st
 
 As stated in the Development View the Standard will be extended with synchronous data exchange and AAS-Submodel 3.0. Therefore, the business logic will be enhanced to also make proactive PCF data offers in addition to asynchronous PCF requests. We recommend all solution and data providers to adapt, test and certify their solution accordingly to enable a smooth transition. The second change to the standard will add customerPartId as an optional field in the PCF request thus enabling creation of a PCF requests with the customerPartId instead of manufacturerPartId.
 
-![alt](url)
+![Supply Change DX](https://github.com/user-attachments/assets/f94df15f-a6c9-4c8e-9f1a-982d731e2fda)
 
 <img width="1984" height="902" alt="Supply Chain DX" src="https://github.com/user-attachments/assets/f94df15f-a6c9-4c8e-9f1a-982d731e2fda"> 
 
