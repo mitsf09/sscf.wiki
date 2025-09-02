@@ -40,7 +40,7 @@ This section the updated design of the business that is required to implement th
 
 # Data Architecture
 
-## Semantic Data Model (Ontology)
+## [Semantic Data Model (Ontology)](https://github.com/mitsf09/sscf/wiki/Semantic-Data-Model-(Ontology))
 
 ## Syntactical Data Model (Schema)
 
