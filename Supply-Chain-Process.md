@@ -22,7 +22,7 @@ As stated in the Development View the Standard will be extended with synchronous
 
 ![alt](url)
 
-<img width="1984" height="902" alt="Supply Chain DX" src="https://github.com/user-attachments/assets/f94df15f-a6c9-4c8e-9f1a-982d731e2fda" 
+<img width="1984" height="902" alt="Supply Chain DX" src="https://github.com/user-attachments/assets/f94df15f-a6c9-4c8e-9f1a-982d731e2fda"> 
 
 In the real world, this will not be implemented this way, at least in the short and medium term. It can be assumed that this process and information chain will break down at certain points in the supply chain. There, data is not requested, but calculated using secondary data, as is standard procedure these days. There can be various reasons for this:
 
