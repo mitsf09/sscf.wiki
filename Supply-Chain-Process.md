@@ -63,7 +63,7 @@ The data consumer can now transfer this data to his internal systems/databases (
 # Customer Journey “PCF Calculation”
 This customer journey describes the calculation of a PCF in compliance with the [Catena-X PCF Rulebook](https://catenax-ev.github.io/assets/files/CX-NFR-PCF-Rulebook_v.3.0-04874a80a6d27511df06e07ae3049278.pdf) with some of the required data obtained via the Catena-X network.
 
-![PCF Calculation Process](https://github.com/user-attachments/assets/5407781c-d3a7-4754-afc7-b405ff5e3028)
+![PCF Calculation Process](https://github.com/user-attachments/assets/cc0b92dd-5de8-43d2-9d77-d21538e5bf33)
 
 The calculation process will often be triggered by an incoming PCF request (see subjourney "[PCF data exchange](https://eclipse-tractusx.github.io/docs-kits/kits/product-carbon-footprint-exchange-kit/adoption-view/#customer-journey-pcf-data-exchange)"). But of course, a PCF calculation can also be carried out proactively without a corresponding request via PCF Request. To determine a PCF, an appropriate calculation tool is usually used, which guides the user through the process and ensures that all relevant data is taken into account. We will limit ourselves here to a generic, tool-independent presentation of the most important steps.
 
