@@ -30,4 +30,7 @@ SPDX-FileCopyrightText: 2023,2024 Contributors to the Eclipse Foundation
 
 [Source URL](https://github.com/eclipse-tractusx/eclipse-tractusx.github.io/tree/main/docs-kits/kits/PCF%20Exchange%20Kit)
 
+***
+[Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
+
 
