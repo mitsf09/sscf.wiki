@@ -10,6 +10,17 @@ In this context, Catena-X offers a decentralized ecosystem supported by standard
 
 Provide a comprehensive overview about the methods and tools for a PCF data exchange in the Catena-X dataspace. Offer various standards and guidelines for industry stakeholders. Provide a detailed description of the essential components required.
 
+The PCF Exchange KIT can be used to exchange PCF data within the Catena-X ecosystem in a decentralized and interoperable manner, while maintaining a high level of data sovereignty. To achieve this, the PCF Exchange KIT leverages other KITs (particularly the platform-related ones), standardized data models, and an Identity and Access Management (IAM) system based on OAuth and Self-Sovereign Identity (SSI) technology.
+
+In order to ensure interoperability, as described in the section on [Semantic Models](https://eclipse-tractusx.github.io/docs-kits/kits/product-carbon-footprint-exchange-kit/adoption-view#semantic-models), a standardized data model is essential. However, it's not only the data model but also the standardized interfaces (both the PCF Exchange API and the standardized API provided by the Connector KIT) that contribute to interoperability.
+
+To enable data sovereignty, Catena-X relies on Self-Sovereign-Identity (SSI). This allows data providers to precisely specify the conditions that must be met before requested data is transmitted. In the context of the PCF KIT, the "PCF Credential" and "Membership Credential" are mandatory. The PCF Credential references the [PCF Framework Agreement](https://catena-x.net/fileadmin/user_upload/04_Einfuehren_und_umsetzen/Governance_Framework/231016_Catena-X_Use_Case_Framework_PCF.pdf) signed by a data consumer. The Membership Credential additionally ensures that the requester is an active member of Catena-X.
+
+The diagram shown here illustrates the interaction between the PCF KIT and the other Catena-X components.
+
+<img width="1529" height="629" alt="image" src="https://github.com/user-attachments/assets/74431e59-eebd-4847-acfa-cd25a5d53938" />
+
+
 # Business Motivation
 
 This section describes why an organization would invest in creating a solution for exchanging PCF data in their supply chain.
