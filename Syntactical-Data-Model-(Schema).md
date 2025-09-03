@@ -9,25 +9,26 @@ The can be found in Github under: [PCF Syntactical Data Models](https://github.c
 The TTL and a JSON example is shown here.
 
 # TTL
-#######################################################################
-# Copyright (c) 2022, 2023, 2024 ZF Friedrichshafen AG
-# Copyright (c) 2022, 2023, 2024 T-Systems International GmbH
-# Copyright (c) 2022, 2023, 2024 Robert Bosch Manufacturing Solutions GmbH
-# Copyright (c) 2022, 2023, 2024 Siemens AG
-# Copyright (c) 2022, 2023, 2024 SAP AG
-# Copyright (c) 2022, 2023, 2024 BASF SE
-# Copyright (c) 2022, 2023, 2024 Contributors to the Eclipse Foundation
-#
-# See the NOTICE file(s) distributed with this work for additional
-# information regarding copyright ownership.
-#
-# This work is made available under the terms of the
-# Creative Commons Attribution 4.0 International (CC-BY-4.0) license,
-# which is available at
-# https://creativecommons.org/licenses/by/4.0/legalcode.
-#
-# SPDX-License-Identifier: CC-BY-4.0
-#######################################################################
+
+\#######################################################################
+\# Copyright (c) 2022, 2023, 2024 ZF Friedrichshafen AG
+\# Copyright (c) 2022, 2023, 2024 T-Systems International GmbH
+\# Copyright (c) 2022, 2023, 2024 Robert Bosch Manufacturing Solutions GmbH
+\# Copyright (c) 2022, 2023, 2024 Siemens AG
+\# Copyright (c) 2022, 2023, 2024 SAP AG
+\# Copyright (c) 2022, 2023, 2024 BASF SE
+\# Copyright (c) 2022, 2023, 2024 Contributors to the Eclipse Foundation
+\#
+\# See the NOTICE file(s) distributed with this work for additional
+\# information regarding copyright ownership.
+\#
+\# This work is made available under the terms of the
+\# Creative Commons Attribution 4.0 International (CC-BY-4.0) license,
+\# which is available at
+\# https://creativecommons.org/licenses/by/4.0/legalcode.
+\#
+\# SPDX-License-Identifier: CC-BY-4.0
+\#######################################################################
 
 @prefix samm: <urn:samm:org.eclipse.esmf.samm:meta-model:2.1.0#> .
 @prefix samm-c: <urn:samm:org.eclipse.esmf.samm:characteristic:2.1.0#> .
