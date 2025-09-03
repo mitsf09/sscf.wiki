@@ -83,5 +83,5 @@ This section the updated design of the business that is required to implement th
 
 ## Glossary
 
-## Licensing 
+## [Licensing](https://github.com/mitsf09/sscf/wiki/Licensing)
 
