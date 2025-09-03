@@ -11,13 +11,21 @@ The current (September 2025) TTL and a JSON example are shown below.
 # TTL
 
 \#######################################################################
+
 \# Copyright (c) 2022, 2023, 2024 ZF Friedrichshafen AG
+
 \# Copyright (c) 2022, 2023, 2024 T-Systems International GmbH
+
 \# Copyright (c) 2022, 2023, 2024 Robert Bosch Manufacturing Solutions GmbH
+
 \# Copyright (c) 2022, 2023, 2024 Siemens AG
+
 \# Copyright (c) 2022, 2023, 2024 SAP AG
+
 \# Copyright (c) 2022, 2023, 2024 BASF SE
+
 \# Copyright (c) 2022, 2023, 2024 Contributors to the Eclipse Foundation
+
 \#
 \# See the NOTICE file(s) distributed with this work for additional
 \# information regarding copyright ownership.
@@ -31,13 +39,21 @@ The current (September 2025) TTL and a JSON example are shown below.
 \#######################################################################
 
 @prefix samm: <urn:samm:org.eclipse.esmf.samm:meta-model:2.1.0#> .
+
 @prefix samm-c: <urn:samm:org.eclipse.esmf.samm:characteristic:2.1.0#> .
+
 @prefix samm-e: <urn:samm:org.eclipse.esmf.samm:entity:2.1.0#> .
+
 @prefix unit: <urn:samm:org.eclipse.esmf.samm:unit:2.1.0#> .
+
 @prefix rdf: <http://www.w3.org/1999/02/22-rdf-syntax-ns#> .
+
 @prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
 @prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
 @prefix : <urn:samm:io.catenax.pcf:7.0.0#> .
+
 @prefix ext-uuid: <urn:samm:io.catenax.shared.uuid:2.0.0#> .
 
 :Pcf a samm:Aspect ;
