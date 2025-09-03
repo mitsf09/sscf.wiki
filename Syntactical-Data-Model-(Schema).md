@@ -968,3 +968,6 @@ samm:properties ( [ samm:property :declaredUnit; samm:payloadName "declaredUnit"
     "id" : "3893bb5d-da16-4dc1-9185-11d97476c254"
   } ]
 }
+
+***
+[Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
