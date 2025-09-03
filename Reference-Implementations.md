@@ -7,3 +7,6 @@ Currently there is no reference FOSS (Free and Open-Source Software) implementat
 [SPF (SupplyOn)](https://www.supplyon.com/en/solutions/sustainability/product-carbon-footprint/#contactform)
 
 [SDE (T-Systems)](https://dih.telekom.com/de/catena-x)
+
+***
+[Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
