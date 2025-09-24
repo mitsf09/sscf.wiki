@@ -59,7 +59,7 @@ This section the updated design of the business that is required to implement th
 
 # Application Architecture
 
-## Integration Model
+## [Integration Model] (https://github.com/mitsf09/sscf/wiki/Integration-Model)
 
 ## API
 
