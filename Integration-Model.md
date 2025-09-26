@@ -6,6 +6,8 @@ Having your own PCF data exchange software, would lead to a different architectu
 
 ![PCF Exchange-Application Architecture](https://github.com/user-attachments/assets/f1439fa5-f4b9-4f3c-92f9-45ea8d33cfc1)
 
+Here the ArchiMate XML file for the diagram above.
+
 
 
 
