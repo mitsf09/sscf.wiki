@@ -10,6 +10,8 @@ Here the ArchiMate XML file for the diagram above.
 
 [PCF Data Exchange](https://github.com/mitsf09/sscf/blob/ca9dd5fcda59da7d577ba70766781a3d2c9f45c1/CX%20PCF%20Use%20Case%20-%20Integration%20Architecture.xml)
 
+[PCF Data Exchange2](CX PCF Use Case - Integration Architecture.xml)
+
 
 ***
 [Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
