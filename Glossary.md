@@ -19,4 +19,6 @@ The Framework was developed jointly by 35 stakeholders from industry and the bro
 The guidance enables companies to better understand carbon emissions on a granular level, improving business decision-making and helping them meet their net zero targets.
 
 
+***
+[Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
 
