@@ -1,4 +1,4 @@
-## Technical requirement
+## Technical requirements
 
 The relevant standards can be downloaded from the official [Catena-X Standard Library](https://catenax-ev.github.io/docs/next/standards/overview):
 
@@ -15,7 +15,7 @@ The relevant standards can be downloaded from the official [Catena-X Standard Li
 * [CX-0126 Industry Core: Part Type 2.1.0](https://catenax-ev.github.io/docs/next/standards/CX-0126-IndustryCorePartType)
 
 
-## Non-technical requirement
+## Non-technical requirements
 
 [Product Carbon Footprint Rulebook (Version 4.0.0)](https://catenax-ev.github.io/assets/files/CX-NFR-PCF-Rulebook_v.4.0-cf1ff4587e6dda0b510d6ae627c20d06.pdf)
 
