@@ -79,8 +79,6 @@ This section the updated design of the business that is required to implement th
 
 ## [Learning Resources](https://github.com/mitsf09/sscf/wiki/Learning-Ressources)
 
-## [References](https://github.com/mitsf09/sscf/wiki/References)
-
 ## [Glossary](https://github.com/mitsf09/sscf/wiki/Glossary)
 
 ## [Licensing](https://github.com/mitsf09/sscf/wiki/Licensing)
