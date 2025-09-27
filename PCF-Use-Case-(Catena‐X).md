@@ -61,7 +61,7 @@ This section the updated design of the business that is required to implement th
 
 ## [Integration Model](https://github.com/mitsf09/sscf/wiki/Integration-Model)
 
-## API
+## [API](https://github.com/mitsf09/sscf/wiki/API)
 
 ## UI
 
