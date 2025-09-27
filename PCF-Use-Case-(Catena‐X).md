@@ -81,7 +81,7 @@ This section the updated design of the business that is required to implement th
 
 ## References
 
-## [Glossary] (https://github.com/mitsf09/sscf/wiki/Glossary)
+## [Glossary](https://github.com/mitsf09/sscf/wiki/Glossary)
 
 ## [Licensing](https://github.com/mitsf09/sscf/wiki/Licensing)
 
