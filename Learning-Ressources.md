@@ -145,4 +145,6 @@ The best way to learn Product Carbon Footprint (PCF) is to start with high-level
 
 [59] Climate Change 2022 https://www.ipcc.ch/report/ar6/wg3/downloads/report/IPCC_AR6_WGIII_SPM.pdf
 
------
+
+***
+[Use Case Overview](https://github.com/mitsf09/sscf/wiki/PCF-Use-Case-(Catena%E2%80%90X))
