@@ -77,7 +77,7 @@ This section the updated design of the business that is required to implement th
 
 ## [Relevant Standards](https://github.com/mitsf09/sscf/wiki/Relevant-Standards)
 
-## Learning Resources
+## Learning Resources(https://github.com/mitsf09/sscf/wiki/Learning-Ressources)
 
 ## References
 
