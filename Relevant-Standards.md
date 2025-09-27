@@ -14,7 +14,6 @@ The relevant standards can be downloaded from the official [Catena-X Standard Li
 
 * [CX-0126 Industry Core: Part Type 2.1.0](https://catenax-ev.github.io/docs/next/standards/CX-0126-IndustryCorePartType)
 
-* []()
 
 ## Non-technical requirement
 
