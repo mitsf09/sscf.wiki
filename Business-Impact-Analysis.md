@@ -3,7 +3,7 @@ Those impacts can be positiv, representing opportunities for the business or (po
 The impact analysis is done based on a business capability model. Each impact point is classified as either opportunity or risk or both and the opportunity/risk is described.
 
 # Business Impact Identification
-<Here comes a business capability map based on level 1 of the APQC framework>
+<Here comes a business capability map in ArchiMate notation based on level 1 of the APQC framework>
 
 # Business Impact Analysis
 ## Develop Vision and Strategy
