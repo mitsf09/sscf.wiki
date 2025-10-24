@@ -1,6 +1,6 @@
 The PCF data model is described in TTL format and from this different other formats are created including:
 * JSON
-* YML
+* YAML
 * AAS (XML)
 * HTML
 
