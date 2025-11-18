@@ -11,5 +11,3 @@ In the digital and sustainability sphere that are many approaches, guideline, st
 As of November 2025, the Sustainable Supply Chain Framework is governed by the Digital Sustainability Group of the MIT Alumni Energy, Environmental and Sustainability Network and is co-developed with in the MIT Innovation Network.
 
 [Digital Sustainability Playbook](https://github.com/mitsf09/sscf/blob/6c32738aeabcf1b8e52f9d7e5da018eaa0b8ce60/Digital%20Sustainability%20Play%20Book%20v0.5.pdf)
-
-https://github.com/mitsf09/sscf/blob/6c32738aeabcf1b8e52f9d7e5da018eaa0b8ce60/Digital%20Sustainability%20Play%20Book%20v0.5.pdf
