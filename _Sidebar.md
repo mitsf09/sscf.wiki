@@ -8,4 +8,4 @@
 * [Digital Sustainability Playbook](https://github.com/mitsf09/sscf/wiki/Digital-Sustainability-Playbook)
 * [Project Setup](https://github.com/mitsf09/sscf/wiki/Project-Setup)
 * [Licensing Model](https://github.com/mitsf09/sscf/wiki/Licensing-Model)
-* Glossary
+* [Glossary](https://github.com/mitsf09/sscf/wiki/Glossary)
