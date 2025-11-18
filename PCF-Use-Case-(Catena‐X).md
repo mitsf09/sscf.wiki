@@ -79,7 +79,7 @@ This section the updated design of the business that is required to implement th
 
 ## [Learning Resources](https://github.com/mitsf09/sscf/wiki/Learning-Ressources)
 
-## [Glossary](https://github.com/mitsf09/sscf/wiki/Glossary)
+## [Glossary](https://github.com/mitsf09/sscf/wiki/CX-PCF-Glossary)
 
 ## [Licensing](https://github.com/mitsf09/sscf/wiki/Licensing)
 
