@@ -5,7 +5,7 @@
 * Sustainable Supply Chain Reference Architecture
 * Solution Building Block Library
 * [Business Analysis Copilot](https://github.com/mitsf09/sscf/wiki/Business-Analysis-Copilot)
-* Digital Sustainability Playbook
+* [Digital Sustainability Playbook](https://github.com/mitsf09/sscf/wiki/Digital-Sustainability-Playbook)
 * [Project Setup](https://github.com/mitsf09/sscf/wiki/Project-Setup)
 * [Licensing Model](https://github.com/mitsf09/sscf/wiki/Licensing-Model)
 * Glossary
