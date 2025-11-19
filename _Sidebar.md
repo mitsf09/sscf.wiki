@@ -4,7 +4,7 @@
 * [Use Case Library](https://github.com/mitsf09/sscf/wiki/Use-Case-Library)
 * [Sustainability Reference Architecture](https://github.com/mitsf09/sscf/wiki/Sustainability-Reference-Architecture)
 * [Solution Building Block Repository](https://github.com/mitsf09/sscf/wiki/Solutions-Building-Block-Repository)
-* [Business Analysis Copilot](https://github.com/mitsf09/sscf/wiki/Business-Analysis-Copilot)
+* [Solution Development Copilot Platform](https://github.com/mitsf09/sscf/wiki/Solution-Development-Copilot-Platform)
 * [Digital Sustainability Playbook](https://github.com/mitsf09/sscf/wiki/Digital-Sustainability-Playbook)
 * [Project Setup](https://github.com/mitsf09/sscf/wiki/Project-Setup)
 * [Licensing Model](https://github.com/mitsf09/sscf/wiki/Licensing-Model)
