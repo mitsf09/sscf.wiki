@@ -12,4 +12,4 @@ We will not provide a description, as those will be changed by the vendor and we
 
 The SBBs are based on the ABBs and the ABBs are based on the use cases in the SSCF. If there are reference implementations of the use case and therefore the associated ABBs, you will see the SBBs here, if the owner of the reference implementation has shared this information with the our initiative. We also offer product vendors or the SSCF community the opportunity to add to the repository.
 
-In the beta version of the SSCF the SBBR will be empty, as we are still building of the content.
+In the beta version (v 0.5) of the SSCF, the SBBR will be empty, as we are still building the content for version 1.0.
