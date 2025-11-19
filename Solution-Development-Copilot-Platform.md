@@ -22,7 +22,7 @@ The Business Analysis Copilot (BAC) is a genAI tool that helps business analysts
 
 We have started to explore the concept of a Business Analysis Copilot in the context of a Capstone project at the Swinburne University of Technology in Melbourne, Australia. An initial POC from a student team is now in the hand of a small team of SSCF community members to create a MVP.
 
-The BAC is an open-source project and can be found here on GitHub: [Solution Architecture Co-Pilot](https://github.com/SACP-MITCG)
+The BAC is an open-source project and can be found here on GitHub: [Business Analysis Copilot](https://github.com/SACP-MITCG)
 
 ## Solution Architecture Copilot
 
