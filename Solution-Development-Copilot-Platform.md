@@ -7,7 +7,7 @@ Together with a model-driven approach (see section Sustainability Reference Arch
 **Evaluating the Benefits of Model-Driven Development**
 Universidad San Jorge, SVIT Research Group https://www.researchgate.net/publication/341834755_Evaluating_the_Benefits_of_Model-Driven_Development_Empirical_Evaluation_Paper
 
-**The Impact of AI on Developer Productivity: Evidence from GitHub Copilot  **
+**The Impact of AI on Developer Productivity: Evidence from GitHub Copilot**
 MIT Sloan School of Management
 https://arxiv.org/abs/2302.06590
 
