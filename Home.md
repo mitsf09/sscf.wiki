@@ -1,3 +1,5 @@
+![alt](url)
+
 # Welcome to the Sustainable Supply Chain Framework (SSCF) Wiki!
 
 The SSCF emerged from a collaboration between the MIT Club of Germany and Plattform Industrie 4.0, with the intend to help organizations with the implementation of sustainability use cases through a mix of open source content and software.
