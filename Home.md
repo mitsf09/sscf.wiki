@@ -1,4 +1,4 @@
-![alt](url)
+![alt](EESN Logo.sq + banner.png)
 
 # Welcome to the Sustainable Supply Chain Framework (SSCF) Wiki!
 
