@@ -1,4 +1,4 @@
-![alt](EESN Logo.sq + banner.png)
+<img width="289" height="121" alt="EESN Logo sq + banner" src="https://github.com/user-attachments/assets/cf3d870b-cc86-4064-aaa9-f541902086a4" />
 
 # Welcome to the Sustainable Supply Chain Framework (SSCF) Wiki!
 
